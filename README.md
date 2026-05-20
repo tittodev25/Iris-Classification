@@ -2,9 +2,7 @@
 # Iris Species Classification
 
 Final project for Data Mining.
-
-## Team Members
-- Add your names here
+Developed by Brandon Villa and Arturo Mendoza
 
 ## Features
 - Random Forest Classification
